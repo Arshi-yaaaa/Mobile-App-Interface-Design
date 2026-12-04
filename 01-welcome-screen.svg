@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+<defs><style>
+.s{font-family:Arial,Helvetica,sans-serif} .b{font-family:Arial,Helvetica,sans-serif;font-weight:700}
+.ink{fill:#171717} .muted{fill:#777} .purple{fill:#8B5CF6} .yellow{fill:#E5FF35}
+</style></defs><rect width="390" height="844" fill="#8B5CF6"/><circle cx="326" cy="105" r="42" fill="#E5FF35"/>
+<g transform="translate(45 120)"><rect width="300" height="390" rx="28" fill="#171717"/><rect x="8" y="8" width="284" height="374" rx="22" fill="#F8F8F8"/><rect x="120" y="17" width="60" height="6" rx="3" fill="#171717"/>
+<text x="26" y="70" class="b ink" font-size="24">Hello, Alex!</text><text x="26" y="93" class="s" fill="#777" font-size="11">What would you like to achieve today?</text>
+<rect x="24" y="118" width="252" height="65" rx="12" fill="#E5FF35"/><circle cx="55" cy="150" r="17" fill="#171717"/><path d="M48 150 l5 5 10 -12" stroke="#E5FF35" stroke-width="3" fill="none"/><text x="82" y="145" class="b ink" font-size="13">My Tasks</text><text x="82" y="162" class="s ink" font-size="10">Stay on top of your day</text>
+<rect x="24" y="195" width="252" height="65" rx="12" fill="#8B5CF6"/><rect x="39" y="211" width="32" height="32" rx="7" fill="#171717"/><path d="M46 220 h18 M46 227 h18 M46 234 h12" stroke="#E5FF35" stroke-width="2"/><text x="82" y="222" class="b" fill="#FFF" font-size="13">Calendar</text><text x="82" y="239" class="s" fill="#FFF" font-size="10">Plan your week</text>
+<rect x="24" y="272" width="252" height="65" rx="12" fill="#FFF" stroke="#E7E7E7"/><rect x="39" y="288" width="32" height="32" rx="7" fill="#171717"/><path d="M46 310 v-9 M54 310 v-16 M62 310 v-12" stroke="#E5FF35" stroke-width="3"/><text x="82" y="299" class="b ink" font-size="13">Statistics</text><text x="82" y="316" class="s" fill="#777" font-size="10">See your progress</text></g>
+<text x="195" y="570" text-anchor="middle" class="b" fill="#FFF" font-size="32">Make room for</text><text x="195" y="610" text-anchor="middle" class="b yellow" font-size="37">great things.</text><text x="195" y="648" text-anchor="middle" class="s" fill="#FFF" font-size="12">Plan your day. Focus on what matters.</text>
+<rect x="42" y="700" width="306" height="54" rx="12" fill="#E5FF35"/><text x="195" y="733" text-anchor="middle" class="b ink" font-size="14">GET STARTED  →</text><text x="195" y="790" text-anchor="middle" class="s" fill="#FFF" font-size="11">Already have an account?  Log in</text></svg>

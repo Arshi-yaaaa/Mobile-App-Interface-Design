@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="844" viewBox="0 0 390 844">
+  <title>Tracko - Create New Task</title>
+  <desc>Editable vector mobile task creation screen with separate text, shapes, icons, fields, and save button.</desc>
+  <defs>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="4" stdDeviation="7" flood-color="#24104f" flood-opacity=".08"/></filter>
+    <style>
+      .font{font-family:Inter,Arial,sans-serif}.ink{fill:#17151d}.muted{fill:#85818d}.purple{fill:#8754f5}.stroke-purple{stroke:#7040dc}.lime{fill:#dfff26}.field{fill:#f1eaff}.white{fill:#fff}
+    </style>
+  </defs>
+  <!-- Background -->
+  <rect id="Background" width="390" height="844" fill="#fbfaff"/>
+  <circle id="Lime-decoration" cx="365" cy="28" r="76" fill="#dfff26"/>
+  <circle id="Purple-decoration" cx="-15" cy="800" r="58" fill="#8754f5" opacity=".08"/>
+
+  <!-- Header -->
+  <g id="Back-button" transform="translate(28 42)">
+    <circle id="Back-button-background" cx="18" cy="18" r="18" fill="#f0eaff"/>
+    <path id="Back-arrow" d="M22 10 L14 18 L22 26 M14 18 H27" fill="none" stroke="#201532" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text id="Page-title" class="font ink" x="28" y="126" font-size="29" font-weight="800">Create New Task</text>
+  <text id="Page-subtitle" class="font muted" x="29" y="153" font-size="13.5" font-weight="400">Stay organized and productive.</text>
+  <rect id="Header-accent-line" x="29" y="174" width="46" height="4" rx="2" class="lime"/>
+
+  <!-- Task name field -->
+  <g id="Task-name-field" filter="url(#softShadow)">
+    <rect id="Task-name-card" x="22" y="204" width="346" height="86" rx="18" class="field"/>
+    <g id="Task-name-icon" transform="translate(40 226)" fill="none" stroke="#7040dc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="2" y="5" width="24" height="27" rx="4"/><path d="M9 8 V4 a5 5 0 0 1 10 0 v4"/>
+    </g>
+    <text id="Task-name-label" class="font ink" x="83" y="235" font-size="13" font-weight="700">Task name</text>
+    <rect id="Task-name-input" x="82" y="246" width="268" height="31" rx="9" class="white"/>
+    <text id="Task-name-placeholder" class="font muted" x="95" y="266" font-size="11.5">Enter task name</text>
+  </g>
+
+  <!-- Description field -->
+  <g id="Description-field" filter="url(#softShadow)">
+    <rect id="Description-card" x="22" y="304" width="346" height="86" rx="18" class="field"/>
+    <g id="Description-icon" transform="translate(41 330)" fill="none" stroke="#7040dc" stroke-width="2.2" stroke-linecap="round">
+      <path d="M9 2 H29 M9 10 H29 M9 18 H24"/><circle cx="3" cy="2" r="1.7" fill="#7040dc"/><circle cx="3" cy="10" r="1.7" fill="#7040dc"/><circle cx="3" cy="18" r="1.7" fill="#7040dc"/>
+    </g>
+    <text id="Description-label" class="font ink" x="83" y="335" font-size="13" font-weight="700">Description</text>
+    <rect id="Description-input" x="82" y="346" width="268" height="31" rx="9" class="white"/>
+    <text id="Description-placeholder" class="font muted" x="95" y="366" font-size="11.5">Add a brief description</text>
+  </g>
+
+  <!-- Date field -->
+  <g id="Date-field" filter="url(#softShadow)">
+    <rect id="Date-card" x="22" y="404" width="346" height="86" rx="18" class="field"/>
+    <g id="Date-icon" transform="translate(41 430)" fill="none" stroke="#7040dc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="4" width="27" height="25" rx="3"/><path d="M7 1 V8 M22 1 V8 M1 11 H28"/>
+    </g>
+    <text id="Date-label" class="font ink" x="83" y="435" font-size="13" font-weight="700">Select date</text>
+    <rect id="Date-input" x="82" y="446" width="268" height="31" rx="9" class="white"/>
+    <text id="Date-placeholder" class="font muted" x="95" y="466" font-size="11.5">DD / MM / YYYY</text>
+    <g id="Date-picker-icon" transform="translate(323 454)" fill="none" stroke="#292331" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="0" y="3" width="17" height="16" rx="2"/><path d="M4 0 V6 M13 0 V6 M0 8 H17"/></g>
+  </g>
+
+  <!-- Time field -->
+  <g id="Time-field" filter="url(#softShadow)">
+    <rect id="Time-card" x="22" y="504" width="346" height="86" rx="18" class="field"/>
+    <g id="Time-icon" transform="translate(41 529)" fill="none" stroke="#7040dc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="14" r="13"/><path d="M14 6 V14 L20 18"/></g>
+    <text id="Time-label" class="font ink" x="83" y="535" font-size="13" font-weight="700">Select time</text>
+    <rect id="Time-input" x="82" y="546" width="268" height="31" rx="9" class="white"/>
+    <text id="Time-placeholder" class="font muted" x="95" y="566" font-size="11.5">-- : --</text>
+    <path id="Time-dropdown-arrow" d="M327 558 l7 7 7 -7" fill="none" stroke="#292331" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Priority field -->
+  <g id="Priority-field" filter="url(#softShadow)">
+    <rect id="Priority-card" x="22" y="604" width="346" height="86" rx="18" class="field"/>
+    <g id="Priority-icon" transform="translate(42 628)" fill="none" stroke="#7040dc" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 31 V2 M4 4 C14 -1 19 10 29 4 V19 C19 25 14 14 4 19"/></g>
+    <text id="Priority-label" class="font ink" x="83" y="635" font-size="13" font-weight="700">Priority</text>
+    <rect id="Priority-input" x="82" y="646" width="268" height="31" rx="9" class="white"/>
+    <text id="Priority-value" class="font ink" x="95" y="666" font-size="11.5" font-weight="500">Medium</text>
+    <path id="Priority-dropdown-arrow" d="M327 658 l7 7 7 -7" fill="none" stroke="#292331" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Save button -->
+  <g id="Save-task-button" filter="url(#softShadow)">
+    <rect id="Save-button-background" x="28" y="728" width="334" height="62" rx="19" class="lime"/>
+    <text id="Save-button-text" class="font ink" x="195" y="765" font-size="16" font-weight="800" text-anchor="middle" letter-spacing=".4">SAVE TASK</text>
+  </g>
+  <text id="Footer-note" class="font muted" x="195" y="818" font-size="9.5" text-anchor="middle">Small steps make big progress.</text>
+</svg>

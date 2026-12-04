@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#FAF8FF"/>
+  <circle cx="382" cy="12" r="76" fill="#DFFF26"/>
+  <circle cx="18" cy="826" r="48" fill="#EEE7FF"/>
+  <circle cx="38" cy="56" r="18" fill="#EEE7FF"/>
+  <path d="M42 56H33M33 56l5-5M33 56l5 5" fill="none" stroke="#8755F5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="32" y="111" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#17151D">Select Time</text>
+  <text x="32" y="137" font-family="Inter, Arial, sans-serif" font-size="11" fill="#8C8797">Choose a time for your task.</text>
+  <rect x="32" y="157" width="48" height="3" rx="1.5" fill="#8755F5"/>
+  <text x="32" y="202" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#25212D">Choose a time slot</text>
+  <rect x="24" y="220" width="342" height="48" rx="14" fill="#EEE8FF"/>
+  <rect x="30" y="226" width="106" height="36" rx="10" fill="#8755F5"/>
+  <text x="83" y="248" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">Morning</text>
+  <text x="195" y="248" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#777184">Afternoon</text>
+  <text x="309" y="248" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600" fill="#777184">Evening</text>
+  <text x="32" y="310" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#25212D">Available times</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="12" text-anchor="middle">
+    <rect x="24" y="330" width="104" height="48" rx="12" fill="#FFFFFF" stroke="#E5DFF0"/>
+    <text x="76" y="359" fill="#514B5D">08:00 AM</text>
+    <rect x="143" y="330" width="104" height="48" rx="12" fill="#8755F5"/>
+    <text x="195" y="359" font-weight="700" fill="#FFFFFF">09:00 AM</text>
+    <rect x="262" y="330" width="104" height="48" rx="12" fill="#FFFFFF" stroke="#E5DFF0"/>
+    <text x="314" y="359" fill="#514B5D">10:00 AM</text>
+    <rect x="24" y="392" width="104" height="48" rx="12" fill="#FFFFFF" stroke="#E5DFF0"/>
+    <text x="76" y="421" fill="#514B5D">11:00 AM</text>
+    <rect x="143" y="392" width="104" height="48" rx="12" fill="#FFFFFF" stroke="#E5DFF0"/>
+    <text x="195" y="421" fill="#514B5D">11:30 AM</text>
+    <rect x="262" y="392" width="104" height="48" rx="12" fill="#FFFFFF" stroke="#E5DFF0"/>
+    <text x="314" y="421" fill="#514B5D">12:00 PM</text>
+  </g>
+  <rect x="24" y="478" width="342" height="116" rx="16" fill="#EEE8FF"/>
+  <circle cx="52" cy="509" r="12" fill="#8755F5"/>
+  <path d="M52 502v8l5 3" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="74" y="506" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="600" fill="#777184">SELECTED TIME</text>
+  <text x="74" y="529" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#201C28">09:00 AM</text>
+  <text x="40" y="565" font-family="Inter, Arial, sans-serif" font-size="10" fill="#817A8D">Morning · A good time to get started</text>
+  <rect x="24" y="632" width="342" height="54" rx="15" fill="#DFFF26"/>
+  <text x="195" y="665" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#17151D">CONFIRM TIME</text>
+  <text x="195" y="716" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="9" fill="#A19AAA">Small steps make big progress.</text>
+</svg>
